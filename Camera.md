@@ -1,4 +1,3 @@
-## Camera
 Camera is the table wich contains methods to control Camera that can move, rotate, scale.
 
 ```lua
