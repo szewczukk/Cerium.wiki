@@ -1,4 +1,3 @@
-## EventManager
 EventManager is the table wich contains the methods to checking state of mouse, keys and window
 ```lua
 
