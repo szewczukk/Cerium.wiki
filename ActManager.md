@@ -1,6 +1,6 @@
 ActManager is table wich contains methods to managing Acts, switching the current Act, adding new Persons to Act and more
 
-``lua
+```lua
 -- Getting Act with given name. You can also storage this Act in variable
 actManager.get("mainAct")
 mainAct = actManager.get("mainAct")
