@@ -1,3 +1,3 @@
 ## Welcome to the Cerium scripting wiki!
 You can writing scripts for Cerium only in <a href="https://www.lua.org" taget="_blank">lua</a> language. To edit
-scripts you can use many of text editors like <a href="https://notepad-plus-plus.org" target="_blank">Notepad++</a> or else text editors with support of lua syntax like <a href="https://www.sublimetext.com/3" target="_blank">Sublime Text 3</a> or <a href="https://atom.io" target="_blank">Atom</a>
+scripts you can use many of text editors like <a href="https://notepad-plus-plus.org" target="_blank">Notepad++</a> or else text editors with support of lua syntax like <a href="https://www.sublimetext.com/3" target="_blank">Sublime Text 3</a> or <a href="https://atom.io" target="_blank">Atom</a>.
