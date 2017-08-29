@@ -5,7 +5,7 @@
 * VertexArray is a surface on which it's possible to place texture.
 * Buttons doesn't need VertexArray to be placed.
 * Scriptable Prop adding feature of Scripting to Person. To modify the Person where the Scriptable is, just use one of methods from this table (example below)
-* RigidBody Prop adding feature of colliding and gravitation. The Person will fall until it doesn't collides with other Person with RigidBody.
+* RigidBody Prop adding feature of colliding and gravitation. The Person will fall until it doesn't collides with other Person with RigidBody and "collideable" tag.
 
 ## Welcome to the Cerium scripting wiki!
 You can writing scripts for Cerium only in <a href="https://www.lua.org" taget="_blank">lua</a> language. To edit
